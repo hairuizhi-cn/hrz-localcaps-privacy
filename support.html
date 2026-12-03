@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalCaps 技术支持 · Support</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --text: #1c1c1e;
+    --secondary: #636366;
+    --line: #e5e5ea;
+    --accent: #2e6bff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0f12;
+      --card: #17181c;
+      --text: #f2f2f7;
+      --secondary: #9b9ba1;
+      --line: #2a2b31;
+      --accent: #6b93ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 40px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue",
+                 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  .logo { width: 52px; height: 52px; border-radius: 14px; flex: none; }
+  .app-name { font-size: 13px; color: var(--secondary); letter-spacing: .04em; text-transform: uppercase; }
+  h1 { font-size: 28px; line-height: 1.3; margin: 0; letter-spacing: -.02em; }
+  .meta { color: var(--secondary); font-size: 13px; margin: 6px 0 0; }
+  .contact {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 22px 26px;
+    margin-bottom: 18px;
+  }
+  .contact p { margin: 0; }
+  .contact .label { color: var(--secondary); font-size: 13px; margin-bottom: 4px; }
+  .contact a { font-size: 18px; font-weight: 600; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 10px 26px;
+    margin-bottom: 18px;
+  }
+  details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  details:last-child { border-bottom: 0; }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    position: relative;
+    padding-right: 24px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -1px;
+    color: var(--secondary);
+    font-weight: 400;
+    font-size: 20px;
+  }
+  details[open] summary::after { content: "−"; }
+  details p, details ul { margin: 10px 0 2px; color: var(--text); }
+  details ul { padding-left: 1.2em; }
+  details li { margin: 4px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 { font-size: 15px; color: var(--secondary); font-weight: 600; margin: 26px 2px 10px; letter-spacing: .02em; }
+  footer { color: var(--secondary); font-size: 13px; text-align: center; margin-top: 28px; line-height: 2; }
+  footer a { color: var(--secondary); text-decoration: underline; }
+  @media (max-width: 480px) {
+    body { padding: 26px 16px 48px; }
+    .card, .contact { padding-left: 20px; padding-right: 20px; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="logo" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#3e7bfa"/>
+          <stop offset="1" stop-color="#1b3fc4"/>
+        </linearGradient>
+      </defs>
+      <rect width="1024" height="1024" fill="url(#bg)"/>
+      <rect x="202" y="317" width="620" height="500" rx="150" fill="#fff"/>
+      <path d="M390 338 L272 216 L322 338 Z" fill="#fff"/>
+      <g fill="#2e6bff">
+        <rect x="272" y="452" width="46" height="120" rx="23"/>
+        <rect x="344" y="407" width="46" height="210" rx="23"/>
+        <rect x="416" y="362" width="46" height="300" rx="23"/>
+        <rect x="488" y="322" width="46" height="380" rx="23"/>
+        <rect x="560" y="362" width="46" height="300" rx="23"/>
+        <rect x="632" y="407" width="46" height="210" rx="23"/>
+        <rect x="704" y="452" width="46" height="120" rx="23"/>
+      </g>
+    </svg>
+    <div>
+      <div class="app-name">LocalCaps</div>
+      <h1>技术支持</h1>
+      <p class="meta">离线语音转写与翻译 · iOS 18 或更高版本</p>
+    </div>
+  </header>
+
+  <div class="contact">
+    <p class="label">需要帮助？请发送邮件（唯一联系方式）</p>
+    <p><a href="mailto:ruizhihai@gmail.com">ruizhihai@gmail.com</a></p>
+  </div>
+
+  <h2>常见问题</h2>
+  <div class="card">
+    <details open>
+      <summary>录音和视频会被上传吗？</summary>
+      <p>不会。语音识别使用内置的 Whisper 模型，在你的设备上离线完成；音频和视频不会上传到服务器。翻译由 Apple 系统框架在设备端完成。详情见<a href="./">隐私政策</a>。</p>
+    </details>
+
+    <details>
+      <summary>如何导入视频或音频？</summary>
+      <p>在首页点击「+」，选择「导入视频或音频」。可以从相册选择视频，或从「文件」中选择音视频文件。导入后 App 会自动提取音轨并生成字幕。</p>
+    </details>
+
+    <details>
+      <summary>为什么第一次转写比较慢？</summary>
+      <p>首次使用需要把语音模型加载到内存，会多花几秒。之后继续转写会明显更快。长视频的处理时间取决于设备性能和视频时长，请保持 App 在前台并耐心等待进度完成。</p>
+    </details>
+
+    <details>
+      <summary>字幕识别不够准确怎么办？</summary>
+      <p>识别效果与录音质量、背景噪音、说话人距离和口音有关。建议在安静环境中、靠近麦克风录制，或导入声音清晰的视频。你也可以在编辑页手动修改字幕文本。</p>
+    </details>
+
+    <details>
+      <summary>如何导出字幕？</summary>
+      <p>打开一条记录，进入编辑页，使用导出功能保存字幕文件（SRT），然后通过系统分享面板保存到「文件」或发送到其他 App。</p>
+    </details>
+
+    <details>
+      <summary>翻译语言包下载失败 / 一直等待？</summary>
+      <p>语言包由 iOS 系统下载和管理，App 无法暂停或加速。请确认网络连接正常，并在「设置 → 语言包」中查看状态。系统一次只能处理一个语言包，请等当前下载完成后再选择其他语言。</p>
+    </details>
+
+    <details>
+      <summary>如何移除广告？已购买但没生效怎么办？</summary>
+      <p>在首页右上角进入「设置」，选择「移除广告」，可以一次性购买永久去广告，也可以观看激励视频获得 12 小时免广告。如果已购买但广告仍然出现，请在购买页点击「恢复购买」；仍无法恢复时，请确认当前 Apple ID 与购买时一致，再通过邮件联系我们。</p>
+    </details>
+
+    <details>
+      <summary>如何删除我的数据？</summary>
+      <p>在首页左滑删除单条记录即可。卸载 App 会清除设备上的全部录音、视频、字幕和设置。开发者不保留任何副本，因此删除后无法恢复。</p>
+    </details>
+
+    <details>
+      <summary>如何申请退款？</summary>
+      <p>所有购买均由 Apple 处理。请访问 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>，使用购买时的 Apple ID 登录并提交退款申请。开发者无权直接办理退款。</p>
+    </details>
+
+    <details>
+      <summary>支持哪些设备？</summary>
+      <p>需要 iOS 18 或更高版本，支持 iPhone 和 iPad。由于语音识别在本机运行，较新的设备处理速度更快。</p>
+    </details>
+  </div>
+
+  <h2>联系与反馈</h2>
+  <div class="card" style="padding-top:18px;padding-bottom:18px">
+    <p style="margin:0 0 6px">写信时请附上：设备型号、iOS 版本、App 版本，以及问题的简要描述或截图。这样能帮助我们更快定位问题。</p>
+    <p style="margin:0"><a href="mailto:ruizhihai@gmail.com">ruizhihai@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <a href="./">隐私政策</a> · <a href="./support.html">技术支持</a><br>
+    © 2026 LocalCaps
+  </footer>
+
+</div>
+</body>
+</html>
